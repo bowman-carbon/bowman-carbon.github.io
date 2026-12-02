@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="兩輪易用性走查的方法與代表案例。">
+<title>介面設計｜Bowman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="介面設計｜Bowman">
+<meta property="og:description" content="兩輪易用性走查的方法與代表案例。">
+<meta property="og:image" content="https://bowman-carbon.github.io/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://bowman-carbon.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<nav class="nav" aria-label="作品集頁面">
+  <div class="wrap">
+    <a class="brand" href="index.html">BOWMAN</a>
+    <div class="right"><ul><li><a href="plan.html">導入計畫</a></li><li><a href="system.html">系統操作</a></li><li><a href="ux.html" class="on" aria-current="page">介面設計</a></li><li><a href="ai.html">AI 協作</a></li><li><a href="tracker.html">輔導管理</a></li></ul><a class="home" href="index.html">← 回到首頁</a></div>
+  </div>
+</nav>
+<header class="dhero"><div class="wrap">
+  <a class="crumb" href="index.html#design">← 回到首頁</a>
+  <div class="eyebrow" style="margin-top:28px">Usability walkthrough</div>
+  <h1>直覺化，來自一次次走查</h1>
+  <p class="lede">我讓 AI 扮演第一次使用的人，從建立公司一路操作到產出報告，記下每個卡住的地方。<br>再由我判斷：是系統的問題，還是操作的問題。</p>
+</div></header>
+<div class="wrap"><div class="layout">
+  <aside class="toc" aria-label="本頁目錄"><a href="#method">走查方法</a><a href="#cases">代表案例</a></aside>
+  <main><section class="block" id="method"><div class="eyebrow">Method</div><h2>走查方法</h2>
+  <ol class="timeline">
+    <li><span class="d">第一輪 · 11-27</span><span><b>新公司首次設定</b>：建立公司、匯入係數、第一次輸入資料。<br>整理出 U01–U13。</span></li>
+    <li><span class="d">第二輪 · 12-01</span><span><b>輸入、修改、報告與新模組</b>：跨年帳單、冷媒、係數修改、查驗準備、減碳目標、產品碳足跡。<br>整理出 U14–U34。</span></li>
+  </ol>
+  <div class="prose" style="margin-top:20px"><p>走查用的全部是虛構資料。<br>不是每個卡住的地方都是系統錯：有一次走查腳本重送了同一個表單，資料沒寫入，查下去是腳本自己的問題，就不列為系統問題。<br>另一次「改了數字仍顯示未核對」，判斷系統行為是對的，要改的是說明（見 U16）。</p></div>
+</section>
+<section class="block" id="cases"><div class="eyebrow">Cases</div><h2>代表案例</h2>
+  <div class="case rv"><div class="case-h"><span class="id">U14 · 第二輪</span><h3>還沒盤查的年度，被判定「已達目標」</h3></div>
+  <div class="case-b"><div><div class="t">發現</div>2026 年只有一張 12 月電費單跨年分攤過去的一小段。減碳目標頁卻顯示「2026 年達成率 365.7%，已達目標值」；報告也拿它做年度比較。</div><div><div class="t">判斷</div>只有分攤紀錄的年度，不算有盤查。還會變動的數字，不能拿來宣稱達標。</div><div class="fix"><div class="t">修正</div>封存的年度是正式數字；未封存但有自己紀錄的標「暫估」，不據以判定；只有分攤紀錄的年度視為未盤查，不參與比較、趨勢和達成率。</div></div></div><div class="case rv"><div class="case-h"><span class="id">U01 · 第一輪</span><h3>匯入官方係數後，電力係數仍是佔位值</h3></div>
+  <div class="case-b"><div><div class="t">發現</div>匯入環境部係數 208 筆成功，但附表一本來就不含電力係數。建立公司時的提示寫「先匯入係數表再輸入」，新手會以為匯入後就沒事了。</div><div><div class="t">判斷</div>提示沒有錯，但會讓人誤會。新手照著做，卻用錯了係數。</div><div class="fix"><div class="t">修正</div>匯入成功訊息加上「電力等係數不在附表一，仍是佔位值，請另外設定」，並附連結。</div></div></div><div class="case rv"><div class="case-h"><span class="id">U04 · 第一輪</span><h3>一筆紀錄都沒有，完整性檢查卻打綠勾</h3></div>
+  <div class="case-b"><div><div class="t">發現</div>0 筆紀錄時，查驗準備的「估算與分攤理由」「數據品質與不確定性」顯示已完成。</div><div><div class="t">判斷</div>沒有資料時的綠勾是假的。查驗人員最怕的就是這種「看起來都完成了」。</div><div class="fix"><div class="t">修正</div>沒有紀錄時改顯示「無資料，無法判斷」，和品質檢核頁的做法一致。</div></div></div><div class="case rv"><div class="case-h"><span class="id">U16 · 第二輪</span><h3>改了係數數字，系統仍說「未核對」</h3></div>
+  <div class="case-b"><div><div class="t">發現</div>只改了數值，「來源說明」還留著原本的「⚠️ 佔位值」提醒文字，系統因此仍把這個係數視為未核對。</div><div><div class="t">判斷</div>系統的判定沒錯：沒寫來源的數字，本來就不能算核對過。問題是畫面沒告訴使用者原因。</div><div class="fix"><div class="t">修正</div>存檔時明確說明「數值已存，但來源說明仍是提醒文字，系統仍視為未核對」，請使用者寫上實際來源。</div></div></div><div class="case rv"><div class="case-h"><span class="id">U18 · 第二輪</span><h3>在查驗準備上傳了佐證，電費頁還說沒上傳</h3></div>
+  <div class="case-b"><div><div class="t">發現</div>同一張帳單跨年分攤成兩筆紀錄，佐證檔掛在其中一筆；電費頁仍顯示「尚未上傳佐證」。</div><div><div class="t">判斷</div>使用者在哪裡上傳，都應該算數。不然他會重複上傳，或以為檔案不見了。</div><div class="fix"><div class="t">修正</div>電費頁讀得到查驗準備的佐證，同一張帳單的紀錄共用佐證；帳單列表加上「補附佐證」連結，點過去自動展開那一筆。</div></div></div>
+</section></main>
+</div></div>
+<div class="wrap"><div class="pager">
+  <a href="system.html">← 上一頁<b>系統操作</b></a>
+  <a href="ai.html" style="text-align:right">下一頁 →<b>AI 協作</b></a>
+</div></div>
+<footer><div class="wrap"><span>BOWMAN · 碳盤查導入作品集　畫面中的公司、人名、帳單皆為虛構</span><a href="https://www.linkedin.com/in/bowman-04b10b156" target="_blank" rel="noopener">LinkedIn ↗</a></div></footer>
+<dialog id="dlg" aria-label="放大檢視">
+  <div class="dlg-bar"><span id="dlg-title"></span><button type="button" id="dlg-close">關閉</button></div>
+  <video id="dlg-video" controls muted playsinline></video>
+  <img id="dlg-img" alt="" hidden>
+</dialog>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

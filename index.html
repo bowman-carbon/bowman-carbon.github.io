@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Bowman 的 ISO 14064-1 碳盤查導入作品集：七階段導入規範、教育訓練、離線盤查系統的實際操作影片，以及用 AI 建置系統的方法。">
+<title>碳盤查導入作品集｜Bowman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="碳盤查導入作品集｜Bowman">
+<meta property="og:description" content="Bowman 的 ISO 14064-1 碳盤查導入作品集：七階段導入規範、教育訓練、離線盤查系統的實際操作影片，以及用 AI 建置系統的方法。">
+<meta property="og:image" content="https://bowman-carbon.github.io/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://bowman-carbon.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<nav class="nav" aria-label="主要區塊">
+  <div class="wrap">
+    <a class="brand" href="#top">BOWMAN</a>
+    <div class="right">
+    <ul>
+      <li><a href="#stages">導入七階段</a></li>
+      <li><a href="#training">教育訓練</a></li>
+      <li><a href="#demo">系統操作</a></li>
+      <li><a href="#report">報告</a></li>
+      <li><a href="#design">介面設計</a></li>
+      <li><a href="#ai">AI 協作</a></li>
+      <li><a href="#tracker">輔導管理</a></li>
+    </ul>
+    <a class="home" href="#top">↑ 回到頂端</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="eyebrow">ISO 14064-1 · 碳盤查導入作品集</div>
+    <h1>把查證現場的判斷，<br>做成企業<wbr><em>自己會用</em>的盤查系統。</h1>
+    <p class="lede">從第一次說明、教育訓練到查驗準備，<br>我用七階段的導入規範，帶兩家製造業完成盤查。<br>系統由我定義規則、指揮 AI 實作，並經過獨立驗收。</p>
+    <div class="sig"><b>BOWMAN</b><i></i><span>溫室氣體查證實務 × AI 系統建置</span></div>
+    <div class="figs">
+      <div class="fig"><div class="n" data-count="7">7<small>階段</small></div><div class="l">導入流程，每一階段都有關卡</div></div>
+      <div class="fig"><div class="n" data-count="2690">2,690<small>項</small></div><div class="l">自動化測試，兩種 Python 版本都通過</div></div>
+      <div class="fig"><div class="n" data-count="2">2<small>家</small></div><div class="l">製造業實際輔導，從教育訓練到產出報告</div></div>
+    </div>
+    <div class="collage" aria-hidden="true">
+  <figure class="c1" data-depth="0.06"><img src="media/trace-calc.jpg" alt="" loading="lazy"></figure>
+  <figure class="c2" data-depth="0.12"><img src="media/report-page.jpg" alt="" loading="lazy"></figure>
+  <figure class="c3" data-depth="0.03"><img src="media/tracker-poster.jpg" alt="" loading="lazy"></figure>
+</div>
+  </div>
+</header>
+
+<section class="sec alt" id="stages">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">Implementation Standard</div><h2>導入七階段</h2><p class="sub">從開發接洽到長期使用的輔導流程</p></div>
+      <div><p>每一階段都先定「關卡」，沒過關卡就不往下走。<br>黃色標籤是節點追蹤在那個階段介入做的事。</p><a class="more" href="plan.html">看完整導入計畫 <span>→</span></a></div>
+    </div>
+
+    <div class="flowwrap rv"><div class="flow" role="img" aria-label="導入七階段與節點追蹤介入時間點"><div class="flab"><span>導入階段</span><span class="o">節點追蹤介入</span></div><a class="fcol" href="plan.html#s01"><span class="fn">01</span><b>開發接洽</b><i class="fdot"></i><span class="ftrk">建檔與聯繫提醒</span></a><a class="fcol" href="plan.html#s02"><span class="fn">02</span><b>說明訪談</b><i class="fdot"></i><span class="ftrk">依身分建議範圍</span></a><a class="fcol" href="plan.html#s03"><span class="fn">03</span><b>導入準備</b><i class="fdot"></i><span class="ftrk">排出導入時程</span></a><a class="fcol" href="plan.html#s04"><span class="fn">04</span><b>教育訓練</b><i class="fdot"></i><span class="ftrk">追訓練與缺件</span></a><a class="fcol" href="plan.html#s05"><span class="fn">05</span><b>填報檢核</b><i class="fdot"></i><span class="ftrk">從登錄期限倒推</span></a><a class="fcol" href="plan.html#s06"><span class="fn">06</span><b>查驗準備</b><i class="fdot"></i><span class="ftrk">查驗陪同</span></a><a class="fcol" href="plan.html#s07"><span class="fn">07</span><b>長期使用</b><i class="fdot"></i><span class="ftrk">年度關懷與續約</span></a></div></div>
+    <div class="ledger" id="ledger">
+      <div class="track"></div><div class="fill" id="fill"></div>
+
+      <div class="stage" data-s="done">
+        <i class="dot"></i>
+        <div><div class="no">01</div><h3>開發接洽</h3><div class="gate">取得 Email、寄一頁說明，對方同意了解</div></div>
+        <div class="act"><p>先確認對方願意了解，<br>再投入說明的時間。</p></div>
+      </div>
+
+      <div class="stage" data-s="done">
+        <i class="dot"></i>
+        <div><div class="no">02</div><h3>說明與需求訪談</h3><div class="gate">說明為何做、怎麼做；企業決定是否導入</div></div>
+        <div class="act"><p>說明為什麼要做碳盤查；<br>訪談找出企業過去卡住的地方。</p>
+          <button class="play" type="button" data-open="why"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>為什麼要做碳盤查　0:40</button></div>
+      </div>
+
+      <div class="stage" data-s="done">
+        <i class="dot"></i>
+        <div><div class="no">03</div><h3>導入準備</h3><div class="gate">導入確認書經雙方確認，帳號建立</div></div>
+        <div class="act"><p>確認範圍、年度與窗口，<br>交一份可以印出來的單據調閱清單。</p></div>
+      </div>
+
+      <div class="stage" data-s="done">
+        <i class="dot"></i>
+        <div><div class="no">04</div><h3>教育訓練與操作</h3><div class="gate">窗口與填報人員通過任務檢核</div></div>
+        <div class="act"><p>啟動會議與教育訓練：從為什麼要盤查講起，<br>再用虛構公司帶課堂練習，實際填完一筆才算過關。</p>
+          <a class="more" href="#training" style="margin-top:10px">看教育訓練內容 <span>↓</span></a></div>
+      </div>
+
+      <div class="stage" data-s="done">
+        <i class="dot"></i>
+        <div><div class="no">05</div><h3>填報檢核與成果確認</h3><div class="gate">資料完整、複核完成，報告經主管確認</div></div>
+        <div class="act"><p>逐筆人工複核，產出中英對照的盤查報告，<br>由企業主管確認。</p>
+          <button class="play" type="button" data-open="trace"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>一筆數字的追溯　1:03</button></div>
+      </div>
+
+      <div class="stage" data-s="done">
+        <i class="dot"></i>
+        <div><div class="no">06</div><h3>查驗準備與銜接</h3><div class="gate">交付包完成並自我檢查；查驗由企業決定</div></div>
+        <div class="act"><p>備齊查驗人員會問的資料並自我檢查；<br>要不要做第三方查驗，由企業決定。</p></div>
+      </div>
+
+      <div class="stage" data-s="done">
+        <i class="dot"></i>
+        <div><div class="no">07</div><h3>長期使用與客戶維持</h3><div class="gate">年度回顧完成，下一年度範圍確認</div></div>
+        <div class="act"><p>年度回顧，確認下一年度範圍；<br>手冊放進 NotebookLM，不會填可以直接問。</p>
+          <button class="play" type="button" data-open="ask"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>用 NotebookLM 問手冊　1:28</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="training">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">Kick-off &amp; Training</div><h2>教育訓練</h2><p class="sub">從科普開始，到企業自己會操作</p></div>
+      <div class="withcover"><button class="cover" type="button" data-zoom="media/train-cover.jpg" data-title="教育訓練簡報封面"><img src="media/train-cover.jpg" alt="教育訓練簡報封面：碳盤查系統操作訓練" loading="lazy"><span>簡報封面・共 30 頁</span></button><p>啟動會議先講為什麼要做、範疇一二三、用量怎麼換成排放量；<br>接著用一家虛構公司示範，學員在練習環境實際填一筆、找出錯誤。<br>每頁都標出對應的手冊章節，課後查得到。</p></div>
+    </div>
+    <div class="rv"><div class="tcards"><article class="tcard"><header><span class="k">01</span><span class="st">為什麼要做</span><span class="pg">簡報 p.3</span></header><h3>公司為何需要碳盤查</h3><dl class="trows"><dt>管理排放</dt><dd>找出用量與排放較大的活動</dd><dt>回應需求</dt><dd>依客戶、供應鏈要求準備資料</dd><dt>支持改善</dt><dd>建立年度比較與減量追蹤的基礎</dd><dt>留下依據</dt><dd>讓內部覆核與第三方查驗能追溯</dd></dl></article><article class="tcard"><header><span class="k">02</span><span class="st">基本觀念</span><span class="pg">簡報 p.5–7</span></header><h3>範疇與計算方式</h3><dl class="trows"><dt>範疇一</dt><dd>直接排放：燃料燃燒、冷媒逸散</dd><dt>範疇二</dt><dd>外購能源的間接排放：電力、蒸汽</dd><dt>範疇三</dt><dd>價值鏈其他間接排放：採購、運輸、通勤</dd></dl><p class="formula">活動數據 × 排放係數<br><span>12,000 kWh × 0.5 kg CO₂e/kWh = 6 t CO₂e</span></p></article><article class="tcard"><header><span class="k">03</span><span class="st">示範一筆</span><span class="pg">簡報 p.15</span></header><h3>一張外購電力帳單</h3><dl class="trows"><dt>據點／表號</dt><dd>PL01／DEMO-PL01-E01</dd><dt>計費期間</dt><dd>2025/01/01–02/28，用計費日</dd><dt>本期用電量</dt><dd>12,000 kWh，填度數不填金額</dd><dt>佐證</dt><dd>附上帳單，能開啟、能辨認來源</dd></dl></article><article class="tcard"><header><span class="k">04</span><span class="st">課堂練習</span><span class="pg">簡報 p.28–29</span></header><h3>自己填一筆，再找出錯誤</h3><dl class="trows"><dt>練習一</dt><dd>6 分鐘完成一筆帳單，存檔後找回紀錄與佐證</dd><dt>練習二</dt><dd>判讀三個常見錯誤：公秉填成公升、年度合計重複、報告仍是草稿</dd></dl></article></div><p class="note tnote">以上節錄自教育訓練簡報（30 頁），課程全程使用虛構公司「青禾示範製造」與虛構教學係數。</p></div>
+  </div>
+</section>
+<section class="sec" id="demo">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">System in use</div><h2>系統實際操作</h2></div>
+      <div><p>滑鼠移到畫面上，以 1.5 倍速預覽；<br>點一下放大，以正常速度播放。</p><a class="more" href="system.html">看全部模組與影片 <span>→</span></a></div>
+    </div>
+    <div class="wall">
+      <div class="clip rv">
+        <div class="cap"><div><div class="stg">階段 02</div><h3>為什麼要做碳盤查</h3></div><p>法規、供應鏈要求與七個步驟，印出來就是調閱清單。</p></div>
+        <div class="screen" data-v="why" tabindex="0" role="button" aria-label="播放：為什麼要做碳盤查">
+          <img src="media/why-poster.jpg" alt="系統說明頁：為什麼要做碳盤查" loading="lazy">
+          <video muted playsinline preload="none" data-src="media/why-full.mp4"></video>
+          <span class="badge">0:40</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span>
+        </div>
+      </div>
+      <div class="clip rv">
+        <div class="cap"><div><div class="stg">階段 05</div><h3>一筆數字的追溯</h3></div><p>完整性檢查、計算軌跡、內部覆核，最後產出中英對照報告。</p></div>
+        <div class="screen" data-v="trace" tabindex="0" role="button" aria-label="播放：一筆數字的追溯">
+          <img src="media/trace-poster.jpg" alt="查驗準備頁：天然氣紀錄的計算軌跡" loading="lazy">
+          <video muted playsinline preload="none" data-src="media/trace-full.mp4"></video>
+          <span class="badge">1:03</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span>
+        </div>
+      </div>
+      <div class="clip rv">
+        <div class="cap"><div><div class="stg">階段 07</div><h3>用 NotebookLM 問手冊</h3></div><p>客戶直接問手冊；來源只有手冊，沒有企業資料。</p></div>
+        <div class="screen" data-v="ask" tabindex="0" role="button" aria-label="播放：用 NotebookLM 問手冊">
+          <img src="media/ask-poster.jpg" alt="NotebookLM 以操作手冊回答問題" loading="lazy">
+          <video muted playsinline preload="none" data-src="media/ask-full.mp4"></video>
+          <span class="badge">1:28</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span>
+        </div>
+      </div>
+      <div class="clip rv">
+        <div class="cap"><div><div class="stg">輔導</div><h3>節點追蹤儀表板</h3></div><p>多家客戶的法定期限、連假壓縮與缺件，一頁看完。</p></div>
+        <div class="screen" data-v="tracker" tabindex="0" role="button" aria-label="播放：節點追蹤儀表板">
+          <img src="media/tracker-poster.jpg" alt="節點追蹤儀表板總覽：三家範例客戶的逾期與到期節點" loading="lazy">
+          <video muted playsinline preload="none" data-src="media/tracker-full.mp4"></video>
+          <span class="badge">0:57</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="report">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">For overseas buyers</div><h2>參展時，拿這一頁給買家看</h2></div>
+      <div><p>國外買家不會打開 Excel 清冊。<br>他們要在幾十秒內看懂三件事：排放多少、怎麼算的、可不可信。<br>系統產出的盤查報告，首頁就是中英對照的摘要。</p><a class="more" href="plan.html#s05">看導入計畫第 05 階段 <span>→</span></a></div>
+    </div>
+    <div class="report">
+      <button class="shot rv" type="button" data-zoom="media/report-page.jpg" data-title="2025 年度溫室氣體盤查報告首頁（虛構展示公司）"><img src="media/report-page.jpg" alt="盤查報告首頁：中英對照的總量、類別分項、邊界、GWP 版本與查證狀態" loading="lazy"><span>報告首頁，點一下放大</span></button>
+      <div class="rv">
+        <ol>
+          <li><span><b>總量與分項</b>：地理基礎與市場基礎總量（市場基礎標示為試算），以及 ISO 14064-1 各類別。</span></li>
+          <li><span><b>方法一眼看懂</b>：ISO 14064-1:2018、IPCC AR6 的 GWP-100、營運控制權邊界。</span></li>
+          <li><span><b>查證狀態如實標示</b>：自我宣告、查證進行中或已查證，不誇大。</span></li>
+          <li><span><b>限制先講清楚</b>：沒達到放行條件的項目，列出理由和決定的人。</span></li>
+          <li><span><b>和前一年度比較</b>：各類別的增減，變動大的項目會標上 ⚠。</span></li>
+          <li><span><b>往下就是完整報告</b>：買家想追問時，每一個數字都能追到算式和原始單據。</span></li>
+        </ol>
+        <p class="ba-note">報告是網頁格式，可以存成 PDF 寄給買家，也可以直接用平板在攤位上展示。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="design">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">Usability walkthrough</div><h2>直覺化，來自一次次走查</h2></div>
+      <div><p>我讓 AI 扮演第一次使用的人，從建立公司一路操作到產出報告，記下每個卡住的地方，再判斷是系統的問題還是操作的問題。<br>兩輪走查共整理出 34 項。</p><a class="more" href="ux.html">看走查紀錄 <span>→</span></a></div>
+    </div>
+    <div class="ba rv">
+      <div class="before">
+        <div class="tag">BEFORE · 走查發現</div>
+        <div class="mock">
+          <div class="row"><span>目標</span><span>2030 減量 25%</span></div>
+          <div class="row"><span>基準年 2025</span><span>72.077 t</span></div>
+          <div class="row"><span>2026 年度</span><span>6.174 t</span></div>
+        </div>
+        <div class="verdict">2026 年達成率 365.7%，已達目標值</div>
+        <p class="why">2026 年只有一張 12 月電費單跨年分攤過去的一小段，根本還沒盤查，系統卻判定已經達標。</p>
+      </div>
+      <div class="after">
+        <div class="tag">AFTER · 修正後</div>
+        <div class="mock">
+          <div class="row"><span>目標</span><span>2030 減量 25%</span></div>
+          <div class="row"><span>基準年 2025（尚未封存，暫估）</span><span>72.077 t</span></div>
+          <div class="row"><span>2026 年度</span><span>未盤查</span></div>
+        </div>
+        <div class="verdict">基準年之後還沒有已封存的盤查年度，尚未判定是否達標。</div>
+        <p class="why">規則改成：封存的年度才是正式數字；<br>未封存的標示暫估，不據以判定；<br>只有分攤紀錄的年度視為未盤查。</p>
+      </div>
+    </div>
+    <p class="ba-note">這是查證人員的直覺：一個還會變動的數字，不能拿來宣稱達標。</p>
+  </div>
+</section>
+
+<section class="sec alt" id="ai">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div><div class="eyebrow">How I build with AI</div><h2>我負責判斷，AI 負責實作，另一個 AI 負責挑錯</h2></div>
+      <div><p>實作由 AI 完成；<br>規則、取捨和「這樣到查證現場會不會出問題」由我決定。<br>每一批修改都交給另一個 AI 獨立驗收，沒過就退回重做。</p><a class="more" href="ai.html">看一個完整的驗收循環 <span>→</span></a></div>
+    </div>
+    <div class="loop" id="loop">
+      <div class="step"><div class="who">BOWMAN</div><h3>定需求與規則</h3><p>寫規格、走查、指出查證現場會出事的地方。</p></div>
+      <div class="step"><div class="who">CLAUDE</div><h3>實作與測試</h3><p>寫程式、補測試、在瀏覽器實際操作確認。</p></div>
+      <div class="step"><div class="who">CODEX</div><h3>獨立驗收</h3><p>只看交付文件和程式，自己重現問題，列出退件項目。</p></div>
+      <div class="step"><div class="who">BOWMAN</div><h3>決定是否通過</h3><p>看驗收結果，決定合併、修正或延後。</p></div>
+    </div>
+    <div class="back rv"><svg viewBox="0 0 28 16" aria-hidden="true"><path d="M26 3H6a3 3 0 0 0-3 3v0a3 3 0 0 0 3 3h0M3 6 1 4M3 6l2-2"/></svg>沒通過就回到第二步，直到每一項都通過。</div>
+    <div class="stats">
+      <div class="stat rv"><div class="n" data-count="365">365</div><div class="l">次提交，2026 年 8 月起</div></div>
+      <div class="stat rv"><div class="n" data-count="2690">2,690</div><div class="l">項自動化測試</div></div>
+      <div class="stat rv"><div class="n" data-count="34">34</div><div class="l">項易用性問題，兩輪走查</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="tracker">
+  <div class="wrap">
+    <div class="tracker">
+      <div class="board rv" role="img" aria-label="節點追蹤儀表板示意：三家範例客戶的燈號與完成率">
+        <div class="bh"><span>公司 × 模組燈號</span><span>範例資料</span></div>
+        <table>
+          <tr><th>公司</th><th>燈號</th><th>完成率</th><th>下一目標日</th></tr>
+          <tr><td>客戶A（範例）</td><td><span class="lamp r"></span>逾期 1</td><td><div class="bar"><i style="width:42%"></i></div></td><td class="mono">03-20</td></tr>
+          <tr><td>客戶B（範例）</td><td><span class="lamp y"></span>即將到期</td><td><div class="bar"><i style="width:65%"></i></div></td><td class="mono">04-10</td></tr>
+          <tr><td>客戶C（範例）</td><td><span class="lamp g"></span>正常</td><td><div class="bar"><i style="width:80%"></i></div></td><td class="mono">05-31</td></tr>
+        </table>
+      </div>
+      <div class="rv">
+        <div class="eyebrow">Consulting tracker</div>
+        <h2 style="font-size:clamp(24px,3vw,34px);margin-top:12px">多家客戶，一頁看完該做什麼</h2>
+        <ul>
+          <li>從法定期限往回推各節點：環境部登錄、碳費、CBAM、CDP、SBTi 等 21 種模組</li>
+          <li>連假落在期限前兩週時提醒「假期壓縮」</li>
+          <li>缺件、待辦、聯繫紀錄集中管理</li>
+          <li>離線單一檔案，資料只存在自己的電腦</li>
+        </ul>
+        <a class="btn" href="tracker.html">看儀表板與展示版 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="bounds">
+  <div class="wrap">
+    <div class="sec-head rv"><div><div class="eyebrow">Boundaries</div><h2>我堅持的界線</h2></div><div><p>這些是寫進導入規範，也寫進系統的原則。</p></div></div>
+    <div class="bounds">
+      <div class="bound rv"><h3>輔導與查驗分開</h3><p>輔導單位不擔任同一客戶的查驗單位；<br>是否查驗，由企業依需求與成本決定。</p></div>
+      <div class="bound rv"><h3>測試通過不等於查驗通過</h3><p>系統的自動化測試證明程式照規則運作，不代表任何一份報告通過第三方查驗。</p></div>
+      <div class="bound rv"><h3>資料不離開企業</h3><p>系統在本地運作，資料不外傳。<br>作品集裡的畫面全部是虛構的展示公司。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head rv" style="margin-bottom:0">
+      <div><div class="eyebrow">Contact</div><h2>歡迎在 LinkedIn 聯絡我</h2></div>
+      <div><p>想看系統實際操作，或聊導入的細節，<br>都可以透過 LinkedIn 留言。</p><a class="btn" href="https://www.linkedin.com/in/bowman-04b10b156" target="_blank" rel="noopener">LinkedIn ↗</a><p class="ba-note">linkedin.com/in/bowman-04b10b156</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>BOWMAN · 碳盤查導入作品集　畫面中的公司、人名、帳單皆為虛構</span><a href="https://www.linkedin.com/in/bowman-04b10b156" target="_blank" rel="noopener">LinkedIn ↗</a></div></footer>
+
+<dialog id="dlg" aria-label="影片播放">
+  <div class="dlg-bar"><span id="dlg-title"></span><button type="button" id="dlg-close">關閉</button></div>
+  <video id="dlg-video" controls muted playsinline></video>
+  <img id="dlg-img" alt="" hidden>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

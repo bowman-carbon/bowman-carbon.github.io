@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="用 AI 開發與驗收碳盤查系統的分工方式與實例。">
+<title>AI 協作｜Bowman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI 協作｜Bowman">
+<meta property="og:description" content="用 AI 開發與驗收碳盤查系統的分工方式與實例。">
+<meta property="og:image" content="https://bowman-carbon.github.io/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://bowman-carbon.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<nav class="nav" aria-label="作品集頁面">
+  <div class="wrap">
+    <a class="brand" href="index.html">BOWMAN</a>
+    <div class="right"><ul><li><a href="plan.html">導入計畫</a></li><li><a href="system.html">系統操作</a></li><li><a href="ux.html">介面設計</a></li><li><a href="ai.html" class="on" aria-current="page">AI 協作</a></li><li><a href="tracker.html">輔導管理</a></li></ul><a class="home" href="index.html">← 回到首頁</a></div>
+  </div>
+</nav>
+<header class="dhero"><div class="wrap">
+  <a class="crumb" href="index.html#ai">← 回到首頁</a>
+  <div class="eyebrow" style="margin-top:28px">How I build with AI</div>
+  <h1>我負責判斷，AI 負責實作，另一個 AI 負責挑錯</h1>
+  <p class="lede">實作由 AI 完成。<br>規則、取捨，以及「這樣到查證現場會不會出問題」，由我決定。</p>
+</div></header>
+<div class="wrap"><div class="layout">
+  <aside class="toc" aria-label="本頁目錄"><a href="#roles">分工</a><a href="#rules">把經驗變成規則</a><a href="#case">一個完整循環</a><a href="#chat">對話節錄</a><a href="#numbers">規模</a><a href="#not">不宣稱的事</a></aside>
+  <main><section class="block" id="roles"><div class="eyebrow">Roles</div><h2>分工</h2>
+  <div class="loop" style="margin-top:24px">
+    <div class="step"><div class="who">BOWMAN</div><h3>定需求與規則</h3><p>寫規格、走查、指出查證現場會出事的地方。</p></div>
+    <div class="step"><div class="who">CLAUDE</div><h3>實作與測試</h3><p>寫程式、補測試、在瀏覽器實際操作確認，並寫好交付驗收的文件。</p></div>
+    <div class="step"><div class="who">CODEX</div><h3>獨立驗收</h3><p>只看交付文件和程式，自己重現問題，列出退件項目。</p></div>
+    <div class="step"><div class="who">BOWMAN</div><h3>決定是否通過</h3><p>看驗收結果，決定合併、修正或延後。</p></div>
+  </div>
+  <div class="prose" style="margin-top:20px"><p>為什麼要兩個 AI：寫程式的一方容易只測自己想到的情況。<br>換一個沒參與實作的來驗收，常常能找到實作方沒想到的邊界。</p></div>
+</section>
+<section class="block" id="rules"><div class="eyebrow">Domain rules</div><h2>把現場經驗變成規則</h2>
+  <div class="modgrid">
+    <div class="mod"><h3>化糞池先問污水去向</h3><p>廠區已接管公共下水道就沒有厭氧分解，不應有這項排放。<br>系統在計算前先問，接管時直接擋下，而不是算完才檢查。</p></div>
+    <div class="mod"><h3>工時用投保人數推算</h3><p>支薪工時含特休、病假，又不含用餐時間，兩個方向的誤差不會互相抵銷。<br>改用逐月投保人數 × 工作日 × 每日工時，並標示資料品質等級。</p></div>
+    <div class="mod"><h3>保留各氣體原始質量</h3><p>只存 CO₂e，換 GWP 版本就得重新輸入。<br>保留 CO₂、CH₄、N₂O 的原始質量，AR6 與 AR5 可以直接切換。</p></div>
+    <div class="mod"><h3>原申報先鎖定</h3><p>年度封存後轉唯讀，查證發現另行記錄，原申報數字不改，每個數字都能追到出自誰、依據什麼。</p></div>
+  </div>
+</section>
+<section class="block" id="case"><div class="eyebrow">One full cycle</div><h2>一個完整循環：產品碳足跡模組</h2>
+  <ol class="timeline">
+    <li><span class="d">10-05 ～ 10-06</span><span><b>規格</b>：設計規格書從 v0.1 經過多輪審閱，修到 v0.5 以上。</span></li>
+    <li><span class="d">10-07</span><span><b>實作交付</b>：P0a 到 P4 各階段完成，交給 Codex 整體驗收。</span></li>
+    <li><span class="d">10-07</span><span><b>退件</b>：Codex 列出 9 項（6 項 P1、3 項 P2）。</span></li>
+    <li><span class="d">10-08</span><span><b>修正</b>：6 次提交；<br>2,146 項測試在兩種 Python 版本都通過。<br>專為這次修正寫的 37 項測試放回修正前的程式，有 27 項失敗，證明測試真的測得到這些問題。</span></li>
+    <li><span class="d">之後</span><span><b>複驗</b>：Codex 重跑自己的檢查，9 項全數通過。</span></li>
+  </ol>
+  <div class="modgrid">
+    <div class="mod"><h3>R01　沒有資料不能當作零排放</h3><p>某個生命週期階段沒填資料時，系統原本算成 0。<br>改成擋下並說明缺什麼；<br>真正的零值另有對照測試確認不受影響。</p></div>
+    <div class="mod"><h3>R06　交付包要是同一個時間點</h3><p>產出途中有人新增需求，包裡可能出現「需求列了佐證、包內卻沒有」。<br>改成交付包只呈現同一快照。</p></div>
+  </div>
+</section>
+<section class="block" id="chat"><div class="eyebrow">Excerpt</div><h2>對話節錄</h2>
+  <div class="chat">
+    <div class="msg ai"><div class="who mono">CLAUDE</div>「已盤查年度」要怎麼判定？建議：已封存＝正式；未封存但有自己的紀錄＝暫估；只有跨年分攤紀錄＝未盤查；達成率只採已封存年度。</div>
+    <div class="msg me"><div class="who mono">BOWMAN</div>先改 U14–U19，已盤查年度照你的建議。</div>
+    <div class="msg ai"><div class="who mono">CLAUDE</div>完成。兩種 Python 版本各 2,690 項測試全數通過，已交 Codex 驗收，附 7 個請它判斷的問題。</div>
+  </div>
+  <p class="note">節錄經縮短與去識別化，原始對話不公開。</p>
+</section>
+<section class="block" id="numbers"><div class="eyebrow">Scale</div><h2>規模</h2>
+  <div class="stats" style="margin-top:8px">
+    <div class="stat"><div class="n">365</div><div class="l">次提交，2026 年 8 月起</div></div>
+    <div class="stat"><div class="n">2,690</div><div class="l">項自動化測試，兩種 Python 版本</div></div>
+    <div class="stat"><div class="n">約 6.5 萬</div><div class="l">行程式（不含測試）</div></div>
+  </div>
+  <p class="note">統計自 2026 年 12 月的開發版本。</p>
+</section>
+<section class="block" id="not"><div class="eyebrow">What I don’t claim</div><h2>不宣稱的事</h2>
+  <ul class="nots">
+    <li>這不是商業產品，沒有上線或對外販售。</li>
+    <li>系統本身沒有經過第三方認證。</li>
+    <li>單機、單一使用者、離線執行，不是多人協作或高併發系統。</li>
+    <li>程式由 AI 寫；<br>我的工作是定規則、做判斷、把關驗收。</li>
+  </ul>
+</section></main>
+</div></div>
+<div class="wrap"><div class="pager">
+  <a href="ux.html">← 上一頁<b>介面設計</b></a>
+  <a href="tracker.html" style="text-align:right">下一頁 →<b>輔導管理</b></a>
+</div></div>
+<footer><div class="wrap"><span>BOWMAN · 碳盤查導入作品集　畫面中的公司、人名、帳單皆為虛構</span><a href="https://www.linkedin.com/in/bowman-04b10b156" target="_blank" rel="noopener">LinkedIn ↗</a></div></footer>
+<dialog id="dlg" aria-label="放大檢視">
+  <div class="dlg-bar"><span id="dlg-title"></span><button type="button" id="dlg-close">關閉</button></div>
+  <video id="dlg-video" controls muted playsinline></video>
+  <img id="dlg-img" alt="" hidden>
+</dialog>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

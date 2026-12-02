@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="碳盤查系統各模組的操作畫面與說明。">
+<title>系統操作｜Bowman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="系統操作｜Bowman">
+<meta property="og:description" content="碳盤查系統各模組的操作畫面與說明。">
+<meta property="og:image" content="https://bowman-carbon.github.io/media/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://bowman-carbon.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<nav class="nav" aria-label="作品集頁面">
+  <div class="wrap">
+    <a class="brand" href="index.html">BOWMAN</a>
+    <div class="right"><ul><li><a href="plan.html">導入計畫</a></li><li><a href="system.html" class="on" aria-current="page">系統操作</a></li><li><a href="ux.html">介面設計</a></li><li><a href="ai.html">AI 協作</a></li><li><a href="tracker.html">輔導管理</a></li></ul><a class="home" href="index.html">← 回到首頁</a></div>
+  </div>
+</nav>
+<header class="dhero"><div class="wrap">
+  <a class="crumb" href="index.html#demo">← 回到首頁</a>
+  <div class="eyebrow" style="margin-top:28px">System in use</div>
+  <h1>系統實際操作</h1>
+  <p class="lede">單機離線執行，資料不離開企業。<br>以下依模組整理。</p>
+</div></header>
+<div class="wrap"><div class="layout">
+  <aside class="toc" aria-label="本頁目錄"><a href="#inventory">組織盤查</a><a href="#cfp">產品碳足跡</a><a href="#disclosure">永續揭露覆核</a><a href="#target">減碳目標</a><a href="#evidence">拍照與佐證</a><a href="#integrity">資料完整性</a></aside>
+  <main><section class="block" id="inventory"><div class="eyebrow">ISO 14064-1</div><h2>組織盤查</h2>
+  <div class="prose"><p>範疇一到三的計算，逐筆保留完整換算過程：用量 → 熱值 → 各氣體質量 → 乘上 GWP → CO₂e，查驗人員可以自己驗算。<br>同一批資料可以產出 GHG Protocol、ISO 14064-1、環境部三種框架的報告。</p></div>
+  <div class="wall" style="margin-top:24px"><div class="clip"><div class="cap"><div><h3>為什麼要做碳盤查</h3></div><p></p></div>
+  <div class="screen" data-v="why" tabindex="0" role="button" aria-label="播放：為什麼要做碳盤查">
+  <img src="media/why-poster.jpg" alt="為什麼要做碳盤查" loading="lazy">
+  <video muted playsinline preload="none" data-src="media/why-full.mp4"></video>
+  <span class="badge">0:40</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span></div></div><div class="clip"><div class="cap"><div><h3>一筆數字的追溯</h3></div><p></p></div>
+  <div class="screen" data-v="trace" tabindex="0" role="button" aria-label="播放：一筆數字的追溯">
+  <img src="media/trace-poster.jpg" alt="一筆數字的追溯" loading="lazy">
+  <video muted playsinline preload="none" data-src="media/trace-full.mp4"></video>
+  <span class="badge">1:03</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span></div></div><div class="clip"><div class="cap"><div><h3>用 NotebookLM 問手冊</h3></div><p></p></div>
+  <div class="screen" data-v="ask" tabindex="0" role="button" aria-label="播放：用 NotebookLM 問手冊">
+  <img src="media/ask-poster.jpg" alt="用 NotebookLM 問手冊" loading="lazy">
+  <video muted playsinline preload="none" data-src="media/ask-full.mp4"></video>
+  <span class="badge">1:28</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span></div></div></div>
+  <div class="media"><button class="shot" type="button" data-zoom="media/report-page.jpg" data-title="盤查報告首頁：中英對照摘要"><img src="media/report-page.jpg" alt="盤查報告首頁：中英對照摘要" loading="lazy"><span>盤查報告首頁：中英對照摘要</span></button><button class="shot" type="button" data-zoom="media/trace-calc.jpg" data-title="計算軌跡"><img src="media/trace-calc.jpg" alt="計算軌跡" loading="lazy"><span>計算軌跡</span></button></div>
+</section>
+<section class="block" id="cfp"><div class="eyebrow">ISO 14067</div><h2>產品碳足跡</h2>
+  <div class="prose"><p>以研究為單位，定義範疇與功能單位；<br>活動數據可以從組織盤查帶入，研究跨年度時提醒分年帶入。<br>支援分配情境、PCR 必要項目缺口判定，以及可交付的研究資料包。</p></div>
+</section>
+<section class="block" id="disclosure"><div class="eyebrow">Disclosure review</div><h2>永續揭露人工覆核</h2>
+  <div class="prose"><p>把永續揭露項目逐項對照系統裡的盤查數據，標出缺漏和不一致，最後由人判定。<br>系統只整理證據，不替人下結論。</p></div>
+</section>
+<section class="block" id="target"><div class="eyebrow">Reduction targets</div><h2>減碳目標</h2>
+  <div class="prose"><p>設定基準年和目標後，系統計算各年度達成率。<br>只有已封存的年度才判定是否達標；<br>還沒封存的年度標示「暫估」，數字仍可能變動，不據以宣稱達標。</p></div>
+</section>
+<section class="block" id="evidence"><div class="eyebrow">Evidence</div><h2>拍照與佐證</h2>
+  <div class="prose"><p>手機拍帳單或發票，本機辨識度數與金額，一律由人確認後才寫入；<br>電費單還會用帳單上的排碳量反推係數，和系統採用的係數交叉檢核。<br>佐證檔和紀錄綁在一起，查驗時從數字直接點到原始單據。</p></div>
+  <div class="wall" style="margin-top:24px"><div class="clip"><div class="cap"><div><h3>拍照填報電費單</h3></div><p>模擬帳單：辨識 → 交叉檢核 → 寫入紀錄。</p></div>
+  <div class="screen" data-v="bill" tabindex="0" role="button" aria-label="播放：拍照填報電費單">
+  <img src="media/bill-poster.jpg" alt="拍照填報電費單" loading="lazy">
+  <video muted playsinline preload="none" data-src="media/bill-full.mp4"></video>
+  <span class="badge">0:39</span><span class="hint">預覽 1.5 倍速・點一下看正常速度</span></div></div></div>
+</section>
+<section class="block" id="integrity"><div class="eyebrow">Integrity &amp; security</div><h2>資料完整性與資安</h2>
+  <div class="modgrid">
+    <div class="mod"><h3>年度封存</h3><p>封存後資料轉唯讀，之後的修正一律另記為查證發現，原申報數字不改動。</p></div>
+    <div class="mod"><h3>雜湊鏈操作日誌</h3><p>每筆日誌包含前一筆的雜湊，直接改資料庫或刪日誌都會被偵測。<br>這是「竄改可證」，不是「竄改不可能」。</p></div>
+    <div class="mod"><h3>實際攻擊驗證</h3><p>樣板注入、多種 XSS、路徑穿越、Zip Slip、CSV 公式注入、權限邊界錯誤，都是先確認可以成功利用，再修補、再驗證。</p></div>
+    <div class="mod"><h3>多公司隔離</h3><p>每家公司獨立資料庫與密碼；<br>匯出整包、取代匯入同樣要驗證。</p></div>
+  </div>
+</section></main>
+</div></div>
+<div class="wrap"><div class="pager">
+  <a href="plan.html">← 上一頁<b>導入計畫</b></a>
+  <a href="ux.html" style="text-align:right">下一頁 →<b>介面設計</b></a>
+</div></div>
+<footer><div class="wrap"><span>BOWMAN · 碳盤查導入作品集　畫面中的公司、人名、帳單皆為虛構</span><a href="https://www.linkedin.com/in/bowman-04b10b156" target="_blank" rel="noopener">LinkedIn ↗</a></div></footer>
+<dialog id="dlg" aria-label="放大檢視">
+  <div class="dlg-bar"><span id="dlg-title"></span><button type="button" id="dlg-close">關閉</button></div>
+  <video id="dlg-video" controls muted playsinline></video>
+  <img id="dlg-img" alt="" hidden>
+</dialog>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
